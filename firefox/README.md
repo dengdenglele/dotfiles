@@ -7,6 +7,9 @@
   - `full-screen-api.ignore-widgets` &rarr `true`
   - [reddit](https://www.reddit.com/r/swaywm/comments/mjgjtr/keep_full_screen_inside_container/)
   - [reddit2](https://www.reddit.com/r/swaywm/comments/1gv48ts/application_fullscreen_without_actually_making/)
+- Avoid issues with fullscreen with AeroSpace window manager
+  - `full-screen-api.macos-native-full-screen` &rarr; `false`
+  - [AeroSpace goodies](https://nikitabobko.github.io/AeroSpace/goodies#non-native-fullscreen-in-firefox)
 
 ## Add duck.ai as search engine
 ```
