@@ -10,6 +10,10 @@
 - Avoid issues with fullscreen with AeroSpace window manager
   - `full-screen-api.macos-native-full-screen` &rarr; `false`
   - [AeroSpace goodies](https://nikitabobko.github.io/AeroSpace/goodies#non-native-fullscreen-in-firefox)
+- Font and symbols differ between two profiles/too small on high resolution 4K screen
+  - `layout.css.devPixelsPerPx` &rarr; default is `-1.0` &rarr; set it to `1.25`
+  - `browser.uidensity` &rarr; default is `0` (Standard) &rarr; set it to `1` (Compact)
+    - equals `about:settings#appearance` &rarr; `Window density` &rarr; `Standard` or `Compact`
 
 ## Add duck.ai as search engine
 ```
