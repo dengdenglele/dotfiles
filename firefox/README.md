@@ -21,3 +21,6 @@
 https://duck.ai/chat?origin=funnel_home_website&hps=1&home=1&prompt=1&q=%s&atb=v514-1
 ```
 - [reddit](https://www.reddit.com/r/duckduckgo/comments/1qjo6p6/can_i_add_duckai_as_a_search_engine_in_firefox/)
+
+## Go to `about:preferences#appearance`
+- Change `Window density` &rarr; `Compact`
