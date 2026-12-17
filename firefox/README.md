@@ -1,4 +1,4 @@
-# Firefox config
+# Firefox
 
 ## Got to `about:config`
 - Disable AV1 support on unsupported devices

@@ -1,6 +1,6 @@
-# macOS default Terminal
+# Aerospace
 
-## Bugs
+## macOS default terminal bugs
 
 ### Opens with unused space at the bottom
 1. Open Terminal.
