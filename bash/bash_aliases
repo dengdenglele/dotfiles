@@ -71,3 +71,4 @@ alias c='clear'
 
 # update system
 alias uu='sudo apt update && sudo apt upgrade -y; sudo dnf update -y; flatpak update -y'
+alias bu='brew update && brew upgrade -y'
